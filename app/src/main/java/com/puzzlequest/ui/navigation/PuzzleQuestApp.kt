@@ -11,11 +11,11 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.List
-import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.QrCodeScanner
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
@@ -60,9 +60,9 @@ import com.puzzlequest.ui.viewmodel.GameViewModel
 
 private sealed class AppRoute(val route: String, val title: String, val icon: ImageVector) {
     data object Home : AppRoute("home", "Ana Sayfa", Icons.Default.Home)
-    data object Tasks : AppRoute("tasks", "Görevler", Icons.Default.List)
+    data object Tasks : AppRoute("tasks", "Görevler", Icons.AutoMirrored.Filled.List)
     data object Scanner : AppRoute("scanner", "QR Tara", Icons.Default.QrCodeScanner)
-    data object Journal : AppRoute("journal", "Günlük", Icons.Default.MenuBook)
+    data object Journal : AppRoute("journal", "Günlük", Icons.AutoMirrored.Filled.MenuBook)
     data object Results : AppRoute("results", "Geçmiş", Icons.Default.History)
 
     companion object {

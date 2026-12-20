@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <title>PuzzleQuest — QR İstasyon Kartları (S1)</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f4f6fa;
+      color: #1a1c1e;
+      margin: 0;
+      padding: 24px;
+    }
+    header {
+      max-width: 1100px;
+      margin: 0 auto 24px auto;
+      text-align: center;
+    }
+    .grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border: 2px solid #d6e3ff;
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      page-break-inside: avoid;
+    }
+    .badge {
+      display: inline-block;
+      background: #1b3b6f;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    h2 {
+      margin: 6px 0 12px 0;
+      font-size: 20px;
+    }
+    img {
+      width: 240px;
+      height: 240px;
+      image-rendering: pixelated;
+      border: 1px solid #e3e7ef;
+      border-radius: 8px;
+      background: #fff;
+    }
+    .code {
+      margin-top: 12px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 16px;
+      font-weight: 700;
+      color: #1b3b6f;
+    }
+    .meta {
+      margin-top: 6px;
+      font-size: 13px;
+      color: #44474e;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .card { box-shadow: none; border-color: #1b3b6f; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PuzzleQuest — QR İstasyon Kartları (Senaryo S1)</h1>
+    <p>Her kart yalnızca senaryo içindeki görevi tanımlar ve doğru cevabı içermez. Telefon/emülatör kamerasıyla taratılabilir veya kod elle girilebilir.</p>
+  </header>
+  <main class="grid">
+    
+            <article class="card">
+              <div class="badge">G1 — Keşif Bölümü</div>
+              <h2>T1 • Örüntü</h2>
+              <img src="T1_PUZZLE_S1_T1.png" alt="QR PUZZLE:S1:T1" />
+              <div class="code">PUZZLE:S1:T1</div>
+              <div class="meta">Başlangıç (Önkoşul yok)</div>
+            </article>
+            <article class="card">
+              <div class="badge">G1 — Keşif Bölümü</div>
+              <h2>T2 • Akrostiş</h2>
+              <img src="T2_PUZZLE_S1_T2.png" alt="QR PUZZLE:S1:T2" />
+              <div class="code">PUZZLE:S1:T2</div>
+              <div class="meta">Önkoşul: T1</div>
+            </article>
+            <article class="card">
+              <div class="badge">G1 — Keşif Bölümü</div>
+              <h2>T3 • Denklem</h2>
+              <img src="T3_PUZZLE_S1_T3.png" alt="QR PUZZLE:S1:T3" />
+              <div class="code">PUZZLE:S1:T3</div>
+              <div class="meta">Önkoşul: T1</div>
+            </article>
+            <article class="card">
+              <div class="badge">G2 — Final Bölümü</div>
+              <h2>T4 • Birleştirme</h2>
+              <img src="T4_PUZZLE_S1_T4.png" alt="QR PUZZLE:S1:T4" />
+              <div class="code">PUZZLE:S1:T4</div>
+              <div class="meta">Önkoşul: T2 ve T3</div>
+            </article>
+            <article class="card">
+              <div class="badge">G2 — Final Bölümü</div>
+              <h2>T5 • Şifre Çözme</h2>
+              <img src="T5_PUZZLE_S1_T5.png" alt="QR PUZZLE:S1:T5" />
+              <div class="code">PUZZLE:S1:T5</div>
+              <div class="meta">Önkoşul: T4</div>
+            </article>
+  </main>
+</body>
+</html>
