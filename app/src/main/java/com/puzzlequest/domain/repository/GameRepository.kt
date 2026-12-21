@@ -11,6 +11,8 @@ import com.puzzlequest.domain.model.TaskStatus
  * Concrete implementations live in the data layer (e.g. SqliteGameRepository)
  * and in unit tests (InMemoryGameRepository).
  */
+
+ // Veritabanı işlemleri ile, Bussines Logic'i ayıran arayüz.
 interface GameRepository {
     /**
      * Creates a new ACTIVE session with initial task progress rows.

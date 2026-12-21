@@ -39,6 +39,8 @@ class ScenarioBuilder {
     private var scenarioDescription: String = ""
     private val rootGroupBuilders: MutableList<TaskGroupBuilder> = mutableListOf()
 
+    // Aşağıdakiler build'in yardımcı fonksiyonları ve hepsi ScenarioBuilder döner.
+
     fun id(id: String): ScenarioBuilder = apply {
         this.scenarioId = id.trim()
     }
